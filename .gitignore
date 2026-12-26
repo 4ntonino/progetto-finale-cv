@@ -1,0 +1,16 @@
+# Dataset (it must be downloaded from the repository of its authors)
+DeepCrack_repo/
+deepcrack/
+patches/
+
+# Trained models (too big for GitHub)
+models/
+
+# Personal files used only to study
+explore.py
+check_duplicates.py
+
+__pycache__/
+env/
+.gradio/
+.DS_Store
