@@ -8,13 +8,16 @@ PATCH_SIZE = 96  # Lato dei ritagli, in pixel
 
 # --- 1. PREPROCESSING ---
 
-def preprocess_image(image):
+def preprocess_image(image, equalize=False):
     """
     Prepara un'immagine a colori per i metodi classici:
     la trasforma in scala di grigi e toglie il rumore con il filtro mediano.
+    Se equalize è True, aumenta anche il contrasto (serve solo per l'esperimento).
     """
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     denoised = cv2.medianBlur(gray, 5)
+    if equalize:
+        return cv2.equalizeHist(denoised)
     return denoised
 
 

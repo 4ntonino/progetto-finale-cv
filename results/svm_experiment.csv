@@ -1,0 +1,7 @@
+equalization,features,validation_accuracy
+True,HOG,0.684
+True,LBP,0.711
+True,HOG+LBP,0.701
+False,HOG,0.847
+False,LBP,0.725
+False,HOG+LBP,0.867
