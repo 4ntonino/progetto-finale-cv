@@ -8,12 +8,15 @@ import zipfile
 import cv2
 import matplotlib.pyplot as plt
 
+from crack_utils import PATCH_SIZE
+
+
 DATASET_URL = "https://github.com/yhlleo/DeepCrack.git"
 REPO_DIR = "DeepCrack_repo"  # Cartella con il repository degli autori
 RAW_DIR = "deepcrack"        # Cartella con le foto originali e le maschere
 PATCH_DIR = "patches"        # Cartella in cui salviamo i ritagli
 RESULTS_DIR = "results"      # Cartella in cui salviamo i grafici
-PATCH_SIZE = 96              # Lato dei ritagli, in pixel
+
 
 # --- 1. DOWNLOAD ---
 
